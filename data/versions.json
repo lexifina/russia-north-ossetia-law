@@ -2158,12 +2158,21 @@
     },
     {
      "from": "2026-11-11",
-     "to": null,
-     "status": "as captured",
+     "to": "2026-12-08",
+     "status": "replaced",
      "text_as_of": null,
      "units": 74,
      "source_url": "http://publication.pravo.gov.ru/api/Documents?Block=region15",
      "sha256": "cdfeb0a3f9bab40c8ce4968646e42162f1f9ac6a2bdd4bbe5494524f09926c2d"
+    },
+    {
+     "from": "2026-12-09",
+     "to": null,
+     "status": "as captured",
+     "text_as_of": null,
+     "units": 87,
+     "source_url": "http://publication.pravo.gov.ru/api/Documents?Block=region15",
+     "sha256": "7cbc444119cf8b6438fddd66f6b20d83c03eebf4c7ec14d7254ec84ee3d6dfb7"
     }
    ]
   }

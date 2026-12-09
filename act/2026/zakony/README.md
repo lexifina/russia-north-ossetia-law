@@ -1,6 +1,6 @@
 # Republic of North Ossetia-Alania: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 10 versions, from 2026-02-09 (latest in force: 2026-11-11) · <http://publication.pravo.gov.ru/documents/block/region15>
+Законы 2026 · 11 versions, from 2026-02-09 (latest in force: 2026-12-09) · <http://publication.pravo.gov.ru/documents/block/region15>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -76,5 +76,18 @@
 | Закон № 71-РЗ | [71-rz.md](71-rz.md) | 1 | 2026-11-11 |
 | Закон № 72-РЗ | [72-rz.md](72-rz.md) | 1 | 2026-11-11 |
 | Закон № 73-РЗ | [73-rz.md](73-rz.md) | 1 | 2026-11-11 |
+| Закон № 74-РЗ | [74-rz.md](74-rz.md) | 1 | 2026-12-09 |
+| Закон № 75-РЗ | [75-rz.md](75-rz.md) | 1 | 2026-12-09 |
+| Закон № 76-РЗ | [76-rz.md](76-rz.md) | 1 | 2026-12-09 |
+| Закон № 77-РЗ | [77-rz.md](77-rz.md) | 1 | 2026-12-09 |
+| Закон № 78-РЗ | [78-rz.md](78-rz.md) | 1 | 2026-12-09 |
+| Закон № 79-РЗ | [79-rz.md](79-rz.md) | 1 | 2026-12-09 |
 | Закон № 8-РЗ | [8-rz.md](8-rz.md) | 1 | 2026-03-06 |
+| Закон № 80-РЗ | [80-rz.md](80-rz.md) | 1 | 2026-12-09 |
+| Закон № 81-РЗ | [81-rz.md](81-rz.md) | 1 | 2026-12-09 |
+| Закон № 82-РЗ | [82-rz.md](82-rz.md) | 1 | 2026-12-09 |
+| Закон № 83-РЗ | [83-rz.md](83-rz.md) | 1 | 2026-12-09 |
+| Закон № 84-РЗ | [84-rz.md](84-rz.md) | 1 | 2026-12-09 |
+| Закон № 85-РЗ | [85-rz.md](85-rz.md) | 1 | 2026-12-09 |
+| Закон № 86-РЗ | [86-rz.md](86-rz.md) | 1 | 2026-12-09 |
 | Закон № 9-РЗ | [9-rz.md](9-rz.md) | 1 | 2026-03-06 |
