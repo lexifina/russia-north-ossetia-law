@@ -4,18 +4,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Republic of North Ossetia-Alania only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-08 05:49 UTC, Republic of North Ossetia-Alania: Official Internet Portal of Legal Information (region15): 9 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-09 15:41 UTC, Republic of North Ossetia-Alania: Official Internet Portal of Legal Information (region15): 9 addresses read; 13 added, 0 changed, 0 removed; changes found; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Republic of North Ossetia-Alania: Official Internet Portal of Legal Information (region15)](http://publication.pravo.gov.ru/documents/block/region15) | `zakony-<year>/` | daily | 2026-12-08 05:49 UTC | no change | watched |
+| [Republic of North Ossetia-Alania: Official Internet Portal of Legal Information (region15)](http://publication.pravo.gov.ru/documents/block/region15) | `zakony-<year>/` | daily | 2026-12-09 15:41 UTC | changes found | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-09 15:40](checks/2026-12.md#ru-pravo-north-ossetia-20261209t154043z) | pravo-north-ossetia | 9 | 13 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-north-ossetia-law/compare/42d7c2abd0b5...beb2db0c87dc) |
 | [2026-12-08 05:49](checks/2026-12.md#ru-pravo-north-ossetia-20261208t054901z) | pravo-north-ossetia | 9 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-07 05:49](checks/2026-12.md#ru-pravo-north-ossetia-20261207t054912z) | pravo-north-ossetia | 9 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-06 05:54](checks/2026-12.md#ru-pravo-north-ossetia-20261206t055403z) | pravo-north-ossetia | 9 | 0 | 0 | 0 | 0 (0) | no change | — |
