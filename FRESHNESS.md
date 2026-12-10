@@ -6,8 +6,8 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Republic of North Ossetia-Alania: Official Internet Portal of Legal Information (region15) · `russia/north-ossetia/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-09 15:41 UTC**.
-- Acts held here: 1 111; current at the source: 1 111; changed at the source since the version held here: 13; no longer at the source: 0.
+- The official source last read and every act held here checked against it: **2026-12-10 00:32 UTC**.
+- Acts held here: 1 124; current at the source: 1 124; changed at the source since the version held here: 0; no longer at the source: 0.
 - Not published: 0 (—); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.md). For programs: [data/checks/latest.json](data/checks/latest.json).

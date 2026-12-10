@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:11:17Z",
+ "generated": "2026-12-10T01:07:05Z",
  "latest": {
   "pravo-north-ossetia|russia/north-ossetia/acts": {
    "attempt": 1,
@@ -13,43 +13,25 @@
    },
    "census": {
     "checked": 1124,
-    "current": 1111,
+    "current": 1124,
     "gone": 0,
-    "held": 1111,
-    "newest_in_repo": "2026-11-11",
-    "pending": 13,
-    "repo": 1111,
+    "held": 1124,
+    "newest_in_repo": "2026-12-09",
+    "pending": 0,
+    "repo": 1124,
     "source_in_scope": 1124
    },
-   "check_id": "ru-pravo-north-ossetia-20261209T154043Z",
-   "commits": {
-    "count": 2,
-    "from": "42d7c2abd0b5207f3a205438a012a1ae38fd2cf7",
-    "to": "beb2db0c87dce1fcc0165e0537df8e33b6adf859"
-   },
+   "check_id": "ru-pravo-north-ossetia-20261210T003139Z",
+   "commits": null,
    "corpus": "russia/north-ossetia/acts",
    "error": null,
-   "finished": "2026-12-09T15:41:23Z",
+   "finished": "2026-12-10T00:32:10Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region15: 1124 law-type documents listed (every page read); 1111 held here; 13 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "changed",
+   "note": "publication.pravo.gov.ru, block region15: 1124 law-type documents listed (every page read); 1124 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "1500202612090001",
-     "1500202612090002",
-     "1500202612090003",
-     "1500202612090004",
-     "1500202612090005",
-     "1500202612090006",
-     "1500202612090007",
-     "1500202612090008",
-     "1500202612090009",
-     "1500202612090010",
-     "1500202612090012",
-     "1500202612090014",
-     "1500202612090016"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
@@ -57,40 +39,16 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "1500202612090001",
-     "1500202612090002",
-     "1500202612090003",
-     "1500202612090004",
-     "1500202612090005",
-     "1500202612090006",
-     "1500202612090007",
-     "1500202612090008",
-     "1500202612090009",
-     "1500202612090010",
-     "1500202612090012",
-     "1500202612090014",
-     "1500202612090016"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "1124 law-type documents in block region15; newest published 2026-12-09",
    "source": "pravo-north-ossetia",
-   "started": "2026-12-09T15:40:43Z",
+   "started": "2026-12-10T00:31:39Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "zakony-2026"
-     ],
-     "new_acts": []
-    },
-    "parts": [
-     "95-watch-20261209-001.json"
-    ]
+    "parts": []
    },
    "verify": {
     "cycle_days": 1,
