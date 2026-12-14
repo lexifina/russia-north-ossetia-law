@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Republic of North Ossetia-Alania only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-13 15:05 UTC, Republic of North Ossetia-Alania: Official Internet Portal of Legal Information (region15): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-14 15:06 UTC, Republic of North Ossetia-Alania: Official Internet Portal of Legal Information (region15): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,15 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-14 15:06](checks/2026-12.md#ru-pravo-north-ossetia-20261214t150605z) | pravo-north-ossetia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 14:06](checks/2026-12.md#ru-pravo-north-ossetia-20261214t140621z) | pravo-north-ossetia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 13:05](checks/2026-12.md#ru-pravo-north-ossetia-20261214t130545z) | pravo-north-ossetia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 12:06](checks/2026-12.md#ru-pravo-north-ossetia-20261214t120623z) | pravo-north-ossetia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 11:05](checks/2026-12.md#ru-pravo-north-ossetia-20261214t110538z) | pravo-north-ossetia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 10:35](checks/2026-12.md#ru-pravo-north-ossetia-20261214t103508z) | pravo-north-ossetia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 09:05](checks/2026-12.md#ru-pravo-north-ossetia-20261214t090519z) | pravo-north-ossetia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 08:05](checks/2026-12.md#ru-pravo-north-ossetia-20261214t080522z) | pravo-north-ossetia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 05:17](checks/2026-12.md#ru-pravo-north-ossetia-20261214t051733z) | pravo-north-ossetia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-13 15:05](checks/2026-12.md#ru-pravo-north-ossetia-20261213t150523z) | pravo-north-ossetia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-13 14:05](checks/2026-12.md#ru-pravo-north-ossetia-20261213t140528z) | pravo-north-ossetia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-13 13:05](checks/2026-12.md#ru-pravo-north-ossetia-20261213t130527z) | pravo-north-ossetia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
