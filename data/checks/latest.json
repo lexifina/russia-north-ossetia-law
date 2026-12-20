@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-19T15:10:58Z",
+ "generated": "2026-12-20T16:54:13Z",
  "latest": {
   "pravo-north-ossetia|russia/north-ossetia/acts": {
-   "attempt": 7,
+   "attempt": 4,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-north-ossetia-20261219T150532Z",
+   "check_id": "ru-pravo-north-ossetia-20261220T164944Z",
    "commits": null,
    "corpus": "russia/north-ossetia/acts",
    "error": "RuntimeError: russia-north-ossetia-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-19T15:05:34Z",
+   "finished": "2026-12-20T16:49:46Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-north-ossetia",
-   "started": "2026-12-19T15:05:32Z",
+   "started": "2026-12-20T16:49:44Z",
    "unexplained": 0,
    "verify": null
   }
