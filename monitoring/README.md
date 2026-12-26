@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Republic of North Ossetia-Alania only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 15:05 UTC, Republic of North Ossetia-Alania: Official Internet Portal of Legal Information (region15): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-26 21:10 UTC, Republic of North Ossetia-Alania: Official Internet Portal of Legal Information (region15): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,9 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:10](checks/2026-12.md#ru-pravo-north-ossetia-20261226t211024z) | pravo-north-ossetia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 08:05](checks/2026-12.md#ru-pravo-north-ossetia-20261223t080550z) | pravo-north-ossetia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 05:11](checks/2026-12.md#ru-pravo-north-ossetia-20261223t051138z) | pravo-north-ossetia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 15:05](checks/2026-12.md#ru-pravo-north-ossetia-20261222t150540z) | pravo-north-ossetia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 14:05](checks/2026-12.md#ru-pravo-north-ossetia-20261222t140542z) | pravo-north-ossetia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 13:05](checks/2026-12.md#ru-pravo-north-ossetia-20261222t130525z) | pravo-north-ossetia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -120,9 +123,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-11-29 05:43](checks/2026-11.md#ru-pravo-north-ossetia-20261129t054314z) | pravo-north-ossetia | 9 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-28 05:49](checks/2026-11.md#ru-pravo-north-ossetia-20261128t054900z) | pravo-north-ossetia | 9 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-27 05:41](checks/2026-11.md#ru-pravo-north-ossetia-20261127t054105z) | pravo-north-ossetia | 9 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-26 05:45](checks/2026-11.md#ru-pravo-north-ossetia-20261126t054508z) | pravo-north-ossetia | 9 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-25 06:19](checks/2026-11.md#ru-pravo-north-ossetia-20261125t061923z) | pravo-north-ossetia | 9 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-24 14:16](checks/2026-11.md#ru-pravo-north-ossetia-20261124t141602z) | pravo-north-ossetia | 10 | 16 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-north-ossetia-law/compare/022bd8147c96...de8ef79da36a) |
 
 ## Check it yourself
 
